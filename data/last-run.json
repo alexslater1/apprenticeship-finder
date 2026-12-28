@@ -1,23 +1,21 @@
 {
-  "date": "2026-12-27",
-  "finished_at": "2026-12-27T13:51:18.917Z",
+  "date": "2026-12-28",
+  "finished_at": "2026-12-28T17:10:24.211Z",
   "status": "ok",
   "trigger": "schedule",
   "stats": {
     "employersAdded": [
-      "ual",
-      "policerecruitment",
-      "dnapayments"
+      "krushtech"
     ],
     "faa": {
-      "vacancies": 3508,
-      "pages": 36,
+      "vacancies": 3492,
+      "pages": 35,
       "relevant": 77,
       "detailFetched": 0,
       "detailErrors": 0,
       "invalid": 0,
       "fetched": 77,
-      "ms": 70468
+      "ms": 68585
     },
     "higherin": {
       "sitemapJobs": 1925,
@@ -28,29 +26,29 @@
       "categoryErrors": 0,
       "capped": "no",
       "fetched": 88,
-      "ms": 17880
+      "ms": 17407
     },
     "reed": {
-      "results": 275,
+      "results": 277,
       "kept": 2,
       "detailFetched": 0,
       "errors": 0,
       "fetched": 2,
-      "ms": 9441
+      "ms": 9538
     },
     "adzuna": {
       "days": 3,
       "calls": 8,
       "errors": 0,
-      "results": 19,
-      "fetched": 19,
-      "ms": 21594
+      "results": 25,
+      "fetched": 25,
+      "ms": 22290
     },
     "scot": {
       "scope": "all GA + MA keyword search",
       "ga": 34,
-      "ma": 20,
-      "vacancies": 54,
+      "ma": 19,
+      "vacancies": 53,
       "relevant": 5,
       "detailFetched": 0,
       "detailErrors": 0,
@@ -59,7 +57,7 @@
       "invalid": 0,
       "capped": "no",
       "fetched": 5,
-      "ms": 3932
+      "ms": 2201
     },
     "wales": {
       "scope": "sector 10 + keyword \"data\"",
@@ -71,7 +69,7 @@
       "errors": 0,
       "invalid": 0,
       "fetched": 0,
-      "ms": 1886
+      "ms": 1959
     },
     "ni": {
       "sectorTotal": 7,
@@ -83,15 +81,16 @@
       "detailErrors": 0,
       "errors": 0,
       "fetched": 0,
-      "ms": 2633
+      "ms": 2508
     },
     "amazing": {
       "pdf": "https://www.amazingapprenticeships.com/wp-content/uploads/2026/10/HD-Listing-October-2026-1.pdf",
       "fromState": 50,
-      "checked": "no",
-      "lastCheck": "2026-12-22",
+      "checked": "yes",
+      "pages": 2,
+      "changed": "no",
       "fetched": 50,
-      "ms": 586
+      "ms": 3251
     },
     "ngtu": {
       "total": 82,
@@ -101,48 +100,48 @@
       "detailErrors": 0,
       "capped": "no",
       "fetched": 5,
-      "ms": 912
+      "ms": 911
     },
     "google_jobs": {
-      "queries": 6,
-      "results": 7,
+      "queries": 8,
+      "results": 8,
       "errors": 0,
       "budgetStop": "no",
-      "fetched": 7,
-      "ms": 43219
+      "fetched": 8,
+      "ms": 39139
     },
     "web_search": {
       "queries": 10,
-      "newUrls": 28,
+      "newUrls": 36,
       "fetched": 0,
       "listings": 0,
-      "suggestions": 8,
+      "suggestions": 22,
       "budgetStop": "no",
-      "ms": 28997
+      "ms": 25682
     },
     "manual": {
       "jobs": 1,
       "unread": 1,
       "fetched": 1,
-      "ms": 536
+      "ms": 897
     },
     "discovery": {
-      "added": 3,
-      "auto": 1,
-      "updated": 0
+      "added": 8,
+      "auto": 5,
+      "updated": 1
     },
     "links": {
-      "checked": 38,
-      "dead": 13,
+      "checked": 60,
+      "dead": 14,
       "closed": 0,
       "applyClosed": 0
     },
     "openedEmployers": [],
     "employers": {
-      "checked": 202,
+      "checked": 203,
       "blocked": 48,
+      "closed": 121,
       "manual": 15,
-      "closed": 120,
       "open": 17,
       "outage": 3,
       "error": 2,
@@ -152,93 +151,87 @@
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 159,
+          "ms": 239,
           "error": "Blocked at https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs: cf-mitigated: challenge"
         },
-        "rps": {
-          "status": "manual",
+        "howdenjoinerylimited": {
+          "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1
+          "ms": 748,
+          "error": "Blocked at https://howdenjoinerylimited.wd103.myworkdayjobs.com/wday/cxs/howdenjoinerylimited/HowdensCareers/jobs: cf-mitigated: challenge"
+        },
+        "london-stock-exchange": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 723,
+          "error": "Blocked at https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs: cf-mitigated: challenge"
         },
         "pa-consulting": {
           "status": "closed",
           "total": 49,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1137
-        },
-        "rightathomesuttonandepsom": {
-          "status": "closed",
-          "total": 5,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1202
+          "ms": 1427
         },
         "motability-operations": {
           "status": "closed",
           "total": 16,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1361
-        },
-        "gors": {
-          "status": "open",
-          "total": null,
-          "candidates": 1,
-          "relevant": 1,
-          "ms": 433
+          "ms": 1439
         },
         "ubs": {
           "status": "closed",
-          "total": 39,
+          "total": 40,
           "candidates": 5,
           "relevant": 0,
-          "ms": 2619
-        },
-        "dwp": {
-          "status": "closed",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1648
-        },
-        "hsbc": {
-          "status": "closed",
-          "total": 17,
-          "candidates": 1,
-          "relevant": 0,
-          "ms": 3026
+          "ms": 2393
         },
         "goldman-sachs": {
           "status": "closed",
           "total": 143,
           "candidates": 2,
           "relevant": 0,
-          "ms": 1757
+          "ms": 1564
         },
-        "met-office": {
+        "hsbc": {
+          "status": "closed",
+          "total": 17,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 3002
+        },
+        "dvla": {
+          "status": "manual",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 0
+        },
+        "gors": {
+          "status": "open",
+          "total": null,
+          "candidates": 1,
+          "relevant": 1,
+          "ms": 378
+        },
+        "rightathomesuttonandepsom": {
+          "status": "closed",
+          "total": 5,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 4537
+        },
+        "dwp": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 958
-        },
-        "ofcom": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1080,
-          "error": "Blocked at https://ofcom.wd3.myworkdayjobs.com/wday/cxs/ofcom/Ofcom_Careers/jobs: cf-mitigated: challenge"
-        },
-        "bank-of-england": {
-          "status": "closed",
-          "total": 38,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1937
+          "ms": 1291
         },
         "kpmg": {
           "status": "manual",
@@ -247,47 +240,55 @@
           "relevant": 0,
           "ms": 0
         },
-        "hmrc": {
+        "met-office": {
           "status": "closed",
-          "total": 51,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1378
-        },
-        "home-office": {
-          "status": "manual",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1
+          "ms": 1303
+        },
+        "ofcom": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 704,
+          "error": "Blocked at https://ofcom.wd3.myworkdayjobs.com/wday/cxs/ofcom/Ofcom_Careers/jobs: cf-mitigated: challenge"
         },
         "stfc": {
           "status": "closed",
           "total": 34,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2299
+          "ms": 1718
+        },
+        "home-office": {
+          "status": "manual",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 0
         },
         "bt": {
           "status": "closed",
-          "total": 199,
+          "total": 200,
           "candidates": 2,
           "relevant": 0,
-          "ms": 4282
+          "ms": 4455
         },
-        "ministry-of-defence": {
-          "status": "open",
-          "total": null,
-          "candidates": 2,
-          "relevant": 2,
-          "ms": 1306
+        "hmrc": {
+          "status": "closed",
+          "total": 52,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1000
         },
         "john-lewis-partnership": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1123,
+          "ms": 690,
           "error": "Blocked at https://jlp.wd3.myworkdayjobs.com/wday/cxs/jlp/JLPjobs_careers/jobs: cf-mitigated: challenge"
         },
         "bnp-paribas": {
@@ -295,58 +296,50 @@
           "total": 1,
           "candidates": 0,
           "relevant": 0,
-          "ms": 3022
+          "ms": 3239
         },
         "grant-thornton": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1134,
+          "ms": 652,
           "error": "Blocked at https://ukgrantt.wd3.myworkdayjobs.com/wday/cxs/ukgrantt/TraineeCareersGrantThornton/jobs: cf-mitigated: challenge"
         },
         "amazon": {
           "status": "open",
-          "total": 637,
+          "total": 634,
           "candidates": 27,
           "relevant": 5,
-          "ms": 11180
+          "ms": 13468
         },
         "pwc": {
           "status": "closed",
           "total": 352,
           "candidates": 0,
           "relevant": 0,
-          "ms": 6926
+          "ms": 5815
         },
         "computacenter": {
           "status": "closed",
           "total": 120,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1813
-        },
-        "unilever": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1061,
-          "error": "Blocked at https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs: cf-mitigated: challenge"
+          "ms": 1709
         },
         "arcadis": {
           "status": "closed",
-          "total": 201,
+          "total": 200,
           "candidates": 9,
           "relevant": 0,
-          "ms": 19355
+          "ms": 17818
         },
         "microsoft": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 415,
+          "ms": 453,
           "error": "HTTP 429 for https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=apprentice&location=United%20Kingdom&start=0: Please try again later"
         },
         "travis-perkins": {
@@ -354,87 +347,125 @@
           "total": 275,
           "candidates": 13,
           "relevant": 0,
-          "ms": 20715
-        },
-        "fujitsu": {
-          "status": "closed",
-          "total": 711,
-          "candidates": 4,
-          "relevant": 0,
-          "ms": 7516
-        },
-        "mha": {
-          "status": "closed",
-          "total": 115,
-          "candidates": 27,
-          "relevant": 0,
-          "ms": 42321
+          "ms": 20565
         },
         "vodafonethree": {
           "status": "open",
-          "total": 1179,
+          "total": 1185,
           "candidates": 11,
           "relevant": 5,
-          "ms": 18172
+          "ms": 10093
+        },
+        "fujitsu": {
+          "status": "closed",
+          "total": 710,
+          "candidates": 4,
+          "relevant": 0,
+          "ms": 8368
         },
         "nationwide": {
           "status": "closed",
-          "total": 150,
+          "total": 153,
           "candidates": 0,
           "relevant": 0,
-          "ms": 3475
-        },
-        "st-jamess-place": {
-          "status": "closed",
-          "total": 17,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1872
+          "ms": 3458
         },
         "bdo": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1092,
+          "ms": 698,
           "error": "Blocked at https://bdouk.wd3.myworkdayjobs.com/wday/cxs/bdouk/BDO_Early_in_Career/jobs: cf-mitigated: challenge"
+        },
+        "st-jamess-place": {
+          "status": "closed",
+          "total": 17,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1325
+        },
+        "unilever": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 703,
+          "error": "Blocked at https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs: cf-mitigated: challenge"
+        },
+        "mha": {
+          "status": "closed",
+          "total": 115,
+          "candidates": 27,
+          "relevant": 0,
+          "ms": 41935
         },
         "tesco": {
           "status": "closed",
           "total": 0,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2802
+          "ms": 2938
         },
         "lidl-gb": {
           "status": "closed",
-          "total": 113,
+          "total": 125,
           "candidates": 0,
           "relevant": 0,
-          "ms": 4095
-        },
-        "marks-and-spencer": {
-          "status": "closed",
-          "total": 51,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 4107
-        },
-        "whitbread": {
-          "status": "manual",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 0
+          "ms": 3648
         },
         "experian": {
           "status": "closed",
           "total": 23,
           "candidates": 0,
           "relevant": 0,
-          "ms": 743
+          "ms": 1048
         },
         "stoke-on-trent-city-council": {
+          "status": "manual",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 0
+        },
+        "gsk": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 99,
+          "error": "Blocked at https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs: cf-mitigated: challenge"
+        },
+        "marks-and-spencer": {
+          "status": "closed",
+          "total": 50,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1496
+        },
+        "santander": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 668,
+          "error": "Blocked at https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs: cf-mitigated: challenge"
+        },
+        "mi5": {
+          "status": "closed",
+          "total": 2,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1432
+        },
+        "pearson": {
+          "status": "closed",
+          "total": 52,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1800
+        },
+        "hse": {
           "status": "manual",
           "total": null,
           "candidates": 0,
@@ -446,88 +477,22 @@
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 103,
+          "ms": 131,
           "error": "Blocked at https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs: cf-mitigated: challenge"
-        },
-        "gsk": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1616,
-          "error": "Blocked at https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs: cf-mitigated: challenge"
-        },
-        "aviva": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 108,
-          "error": "Blocked at https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs: cf-mitigated: challenge"
-        },
-        "santander": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1101,
-          "error": "Blocked at https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs: cf-mitigated: challenge"
-        },
-        "allianz": {
-          "status": "closed",
-          "total": 97,
-          "candidates": 1,
-          "relevant": 0,
-          "ms": 2750
-        },
-        "mi5": {
-          "status": "closed",
-          "total": 2,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1353
-        },
-        "pearson": {
-          "status": "closed",
-          "total": 51,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1710
-        },
-        "hse": {
-          "status": "manual",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1
         },
         "entain": {
           "status": "closed",
           "total": 230,
           "candidates": 0,
           "relevant": 0,
-          "ms": 3479
-        },
-        "royal-london": {
-          "status": "closed",
-          "total": 39,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1510
-        },
-        "legal-and-general": {
-          "status": "open",
-          "total": 24,
-          "candidates": 1,
-          "relevant": 1,
-          "ms": 2668
+          "ms": 3295
         },
         "clarionhg": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1112,
+          "ms": 706,
           "error": "Blocked at https://clarionhg.wd3.myworkdayjobs.com/wday/cxs/clarionhg/Clarion_External_Careers/jobs: cf-mitigated: challenge"
         },
         "sanofi": {
@@ -535,75 +500,61 @@
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2653,
+          "ms": 694,
           "error": "Blocked at https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs: cf-mitigated: challenge"
-        },
-        "asda": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 2609,
-          "error": "Blocked at https://asda.wd103.myworkdayjobs.com/wday/cxs/asda/AsdaJobs/jobs: cf-mitigated: challenge"
         },
         "hyperiongrp": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2591,
+          "ms": 690,
           "error": "Blocked at https://hyperiongrp.wd3.myworkdayjobs.com/wday/cxs/hyperiongrp/hyperion_external/jobs: cf-mitigated: challenge"
         },
-        "homes-england": {
-          "status": "closed",
+        "asda": {
+          "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 383
-        },
-        "nestle": {
-          "status": "closed",
-          "total": 1932,
-          "candidates": 1,
-          "relevant": 0,
-          "ms": 2968
-        },
-        "capgemini": {
-          "status": "error",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 63007,
-          "error": "The operation was aborted due to timeout"
-        },
-        "admiral": {
-          "status": "closed",
-          "total": 27,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1142
+          "ms": 2200,
+          "error": "Blocked at https://asda.wd103.myworkdayjobs.com/wday/cxs/asda/AsdaJobs/jobs: cf-mitigated: challenge"
         },
         "prysmiangroup": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2593,
+          "ms": 721,
           "error": "Blocked at https://prysmiangroup.wd3.myworkdayjobs.com/wday/cxs/prysmiangroup/Careers/jobs: cf-mitigated: challenge"
+        },
+        "homes-england": {
+          "status": "closed",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 150
+        },
+        "nestle": {
+          "status": "closed",
+          "total": 1929,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 2581
         },
         "arm": {
           "status": "closed",
           "total": 382,
           "candidates": 0,
           "relevant": 0,
-          "ms": 681
+          "ms": 1485
         },
-        "wtw": {
-          "status": "closed",
-          "total": 548,
-          "candidates": 4,
+        "capgemini": {
+          "status": "error",
+          "total": null,
+          "candidates": 0,
           "relevant": 0,
-          "ms": 21854
+          "ms": 63006,
+          "error": "The operation was aborted due to timeout"
         },
         "nhsbsa": {
           "status": "manual",
@@ -612,12 +563,12 @@
           "relevant": 0,
           "ms": 0
         },
-        "bloomberg": {
+        "bbc": {
           "status": "closed",
-          "total": 275,
-          "candidates": 1,
+          "total": 48,
+          "candidates": 0,
           "relevant": 0,
-          "ms": 37654
+          "ms": 1276
         },
         "acas": {
           "status": "manual",
@@ -626,40 +577,47 @@
           "relevant": 0,
           "ms": 0
         },
-        "bank-of-america": {
-          "status": "open",
-          "total": 22,
-          "candidates": 11,
-          "relevant": 3,
-          "ms": 92053
-        },
-        "bbc": {
-          "status": "closed",
-          "total": 50,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1183
-        },
         "dstl": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1092
+          "ms": 281
         },
         "corndel": {
           "status": "closed",
           "total": 7,
           "candidates": 0,
           "relevant": 0,
-          "ms": 930
+          "ms": 711
         },
         "channel-4": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 837
+          "ms": 831
+        },
+        "ons": {
+          "status": "open",
+          "total": null,
+          "candidates": 4,
+          "relevant": 4,
+          "ms": 1183
+        },
+        "allianz": {
+          "status": "closed",
+          "total": 101,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 4216
+        },
+        "wtw": {
+          "status": "closed",
+          "total": 548,
+          "candidates": 4,
+          "relevant": 0,
+          "ms": 21153
         },
         "wwl-nhs": {
           "status": "manual",
@@ -668,33 +626,99 @@
           "relevant": 0,
           "ms": 0
         },
-        "ons": {
-          "status": "open",
+        "aviva": {
+          "status": "blocked",
           "total": null,
-          "candidates": 4,
-          "relevant": 4,
-          "ms": 1444
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 141,
+          "error": "Blocked at https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs: cf-mitigated: challenge"
         },
         "hydrographic-office": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 4545
+          "ms": 3729
+        },
+        "legal-and-general": {
+          "status": "open",
+          "total": 24,
+          "candidates": 1,
+          "relevant": 1,
+          "ms": 2266
+        },
+        "delta": {
+          "status": "closed",
+          "total": 0,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 880
+        },
+        "bloomberg": {
+          "status": "closed",
+          "total": 276,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 41094
+        },
+        "royal-london": {
+          "status": "closed",
+          "total": 39,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1527
+        },
+        "bank-of-america": {
+          "status": "open",
+          "total": 22,
+          "candidates": 11,
+          "relevant": 3,
+          "ms": 91809
+        },
+        "admiral": {
+          "status": "closed",
+          "total": 27,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1029
         },
         "zurich": {
           "status": "closed",
           "total": 695,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1758
+          "ms": 1580
+        },
+        "eon": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1635,
+          "error": "Blocked at https://careers.eon.com/search/?q=&locationsearch=United%20Kingdom&startrow=0&sortColumn=referencedate&sortDirection=desc: cf-mitigated: challenge"
+        },
+        "pinpointhq": {
+          "status": "error",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 145,
+          "error": "HTTP 404 for https://www.pinpointhq.com/postings.json: <!DOCTYPE html><!-- Last Published: Fri Dec 18 2026 16:37:39 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.pinpointhq.com\" d"
+        },
+        "ageas": {
+          "status": "closed",
+          "total": 7,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1179
         },
         "airbus": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1075,
+          "ms": 652,
           "error": "Blocked at https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs: cf-mitigated: challenge"
         },
         "bentley-motors": {
@@ -702,90 +726,286 @@
           "total": 0,
           "candidates": 0,
           "relevant": 0,
-          "ms": 3225
+          "ms": 2766
         },
-        "delta": {
-          "status": "closed",
-          "total": 0,
+        "fca": {
+          "status": "blocked",
+          "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 648
+          "ms": 743,
+          "error": "Blocked at https://fca.wd3.myworkdayjobs.com/wday/cxs/fca/FCA_Careers/jobs: cf-mitigated: challenge"
+        },
+        "sky": {
+          "status": "closed",
+          "total": 95,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 508
         },
         "bmw": {
           "status": "closed",
-          "total": 908,
+          "total": 899,
           "candidates": 7,
           "relevant": 0,
-          "ms": 12390
+          "ms": 11772
         },
         "mbda": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1051,
+          "ms": 691,
           "error": "Blocked at https://mbda.wd3.myworkdayjobs.com/wday/cxs/mbda/MBDA-UK/jobs: cf-mitigated: challenge"
         },
-        "babcock-international": {
-          "status": "open",
-          "total": 380,
-          "candidates": 61,
-          "relevant": 2,
-          "ms": 61549
+        "thg": {
+          "status": "closed",
+          "total": 80,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 199
+        },
+        "carrier": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 424,
+          "error": "Blocked at https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs: cf-mitigated: challenge"
         },
         "ministry-of-justice": {
           "status": "closed",
-          "total": 435,
+          "total": 430,
           "candidates": 0,
           "relevant": 0,
-          "ms": 62152
+          "ms": 60814
         },
-        "sellafield": {
-          "status": "closed",
-          "total": 4,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1710
-        },
-        "eon": {
+        "rolls-royce": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1664,
-          "error": "Blocked at https://careers.eon.com/search/?q=&locationsearch=United%20Kingdom&startrow=0&sortColumn=referencedate&sortDirection=desc: cf-mitigated: challenge"
+          "ms": 714,
+          "error": "Blocked at https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/Apprentice/jobs: cf-mitigated: challenge"
         },
-        "shell": {
+        "magnahousing": {
+          "status": "closed",
+          "total": 6,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 671
+        },
+        "iqm": {
+          "status": "closed",
+          "total": 25,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 831
+        },
+        "cardinalhealth": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1125,
-          "error": "Blocked at https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs: cf-mitigated: challenge"
+          "ms": 91,
+          "error": "Blocked at https://cardinalhealth.wd1.myworkdayjobs.com/wday/cxs/cardinalhealth/EXT/jobs: cf-mitigated: challenge"
         },
-        "koch": {
-          "status": "closed",
-          "total": 240,
-          "candidates": 1,
-          "relevant": 0,
-          "ms": 62694
-        },
-        "pinpointhq": {
-          "status": "error",
+        "transunion": {
+          "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 215,
-          "error": "HTTP 404 for https://www.pinpointhq.com/postings.json: <!DOCTYPE html><!-- Last Published: Fri Dec 18 2026 16:37:39 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.pinpointhq.com\" d"
+          "ms": 106,
+          "error": "Blocked at https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/TransUnion/jobs: cf-mitigated: challenge"
         },
         "qinetiq": {
           "status": "open",
           "total": 313,
           "candidates": 28,
           "relevant": 10,
-          "ms": 43598
+          "ms": 28288
+        },
+        "volkswagen": {
+          "status": "closed",
+          "total": 1,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1266
+        },
+        "snappyshopper": {
+          "status": "closed",
+          "total": 4,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 632
+        },
+        "directmedics": {
+          "status": "closed",
+          "total": 100,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 828
+        },
+        "koch": {
+          "status": "closed",
+          "total": 240,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 63809
+        },
+        "accenture": {
+          "status": "open",
+          "total": 18,
+          "candidates": 8,
+          "relevant": 3,
+          "ms": 1001
+        },
+        "babcock-international": {
+          "status": "open",
+          "total": 371,
+          "candidates": 61,
+          "relevant": 2,
+          "ms": 61120
+        },
+        "yunex-traffic": {
+          "status": "open",
+          "total": 141,
+          "candidates": 12,
+          "relevant": 2,
+          "ms": 15640
+        },
+        "sellafield": {
+          "status": "closed",
+          "total": 4,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 3261
+        },
+        "deloitte": {
+          "status": "manual",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1
+        },
+        "virgin-media-o2": {
+          "status": "closed",
+          "total": 31,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 8884
+        },
+        "caterpillar-u-k": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 180,
+          "error": "Blocked at https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs: cf-mitigated: challenge"
+        },
+        "assaabloy": {
+          "status": "closed",
+          "total": 957,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1488
+        },
+        "northumbrian-water": {
+          "status": "closed",
+          "total": 19,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1590
+        },
+        "awepeople": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 647,
+          "error": "Blocked at https://awepeople.wd3.myworkdayjobs.com/wday/cxs/awepeople/Apprentice_Careers/jobs: cf-mitigated: challenge"
+        },
+        "auto-trader": {
+          "status": "closed",
+          "total": 18,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 78
+        },
+        "conaservices": {
+          "status": "closed",
+          "total": 1355,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 2085
         },
         "scottishpower": {
+          "status": "manual",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 0
+        },
+        "codefirstgirls": {
+          "status": "closed",
+          "total": 24,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 705
+        },
+        "hitachi": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 113,
+          "error": "Blocked at https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs: cf-mitigated: challenge"
+        },
+        "audit-wales": {
+          "status": "closed",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1560
+        },
+        "job-boards": {
+          "status": "closed",
+          "total": 537,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 620
+        },
+        "dxc-technology": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 90,
+          "error": "Blocked at https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs: cf-mitigated: challenge"
+        },
+        "shell": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 713,
+          "error": "Blocked at https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs: cf-mitigated: challenge"
+        },
+        "rsm": {
+          "status": "open",
+          "total": 100,
+          "candidates": 39,
+          "relevant": 5,
+          "ms": 161346
+        },
+        "power-networks": {
+          "status": "closed",
+          "total": 13,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 2357
+        },
+        "ibm": {
           "status": "manual",
           "total": null,
           "candidates": 0,
@@ -797,241 +1017,78 @@
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1547
+          "ms": 712
         },
-        "fca": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1092,
-          "error": "Blocked at https://fca.wd3.myworkdayjobs.com/wday/cxs/fca/FCA_Careers/jobs: cf-mitigated: challenge"
-        },
-        "sky": {
+        "british-airways": {
           "status": "closed",
-          "total": 100,
+          "total": 47,
           "candidates": 0,
           "relevant": 0,
-          "ms": 747
+          "ms": 518
         },
-        "carrier": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 109,
-          "error": "Blocked at https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs: cf-mitigated: challenge"
-        },
-        "magnahousing": {
+        "kier": {
           "status": "closed",
-          "total": 6,
+          "total": 379,
           "candidates": 0,
           "relevant": 0,
-          "ms": 939
+          "ms": 1016
         },
-        "thg": {
+        "mace": {
           "status": "closed",
-          "total": 81,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 258
-        },
-        "iqm": {
-          "status": "closed",
-          "total": 27,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1063
-        },
-        "cardinalhealth": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1608,
-          "error": "Blocked at https://cardinalhealth.wd1.myworkdayjobs.com/wday/cxs/cardinalhealth/EXT/jobs: cf-mitigated: challenge"
-        },
-        "rsm": {
-          "status": "open",
-          "total": 100,
-          "candidates": 39,
-          "relevant": 5,
-          "ms": 161977
-        },
-        "leonardo": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1083,
-          "error": "Blocked at https://leonardocompany.wd3.myworkdayjobs.com/wday/cxs/leonardocompany/LeonardoCareerSite/jobs: cf-mitigated: challenge"
-        },
-        "snappyshopper": {
-          "status": "closed",
-          "total": 4,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 841
-        },
-        "directmedics": {
-          "status": "closed",
-          "total": 100,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1097
-        },
-        "transunion": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1624,
-          "error": "Blocked at https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/TransUnion/jobs: cf-mitigated: challenge"
-        },
-        "accenture": {
-          "status": "open",
-          "total": 18,
-          "candidates": 8,
-          "relevant": 3,
-          "ms": 1293
-        },
-        "virgin-media-o2": {
-          "status": "closed",
-          "total": 31,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 9028
-        },
-        "assaabloy": {
-          "status": "closed",
-          "total": 956,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1477
-        },
-        "caterpillar-u-k": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 135,
-          "error": "Blocked at https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs: cf-mitigated: challenge"
-        },
-        "deloitte": {
-          "status": "manual",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 0
-        },
-        "conaservices": {
-          "status": "closed",
-          "total": 1356,
+          "total": 244,
           "candidates": 1,
           "relevant": 0,
-          "ms": 2262
+          "ms": 5513
         },
-        "codefirstgirls": {
-          "status": "closed",
-          "total": 24,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 917
-        },
-        "auto-trader": {
+        "krushtech": {
           "status": "closed",
           "total": 18,
           "candidates": 0,
           "relevant": 0,
-          "ms": 123
-        },
-        "hitachi": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 103,
-          "error": "Blocked at https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs: cf-mitigated: challenge"
+          "ms": 684
         },
         "thales": {
           "status": "open",
           "total": 187,
           "candidates": 43,
           "relevant": 8,
-          "ms": 55195
-        },
-        "job-boards": {
-          "status": "closed",
-          "total": 541,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1172
-        },
-        "audit-wales": {
-          "status": "closed",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 2005
-        },
-        "dxc-technology": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 141,
-          "error": "Blocked at https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs: cf-mitigated: challenge"
-        },
-        "yunex-traffic": {
-          "status": "open",
-          "total": 141,
-          "candidates": 12,
-          "relevant": 2,
-          "ms": 18927
-        },
-        "ibm": {
-          "status": "manual",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 0
-        },
-        "awepeople": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1113,
-          "error": "Blocked at https://awepeople.wd3.myworkdayjobs.com/wday/cxs/awepeople/Apprentice_Careers/jobs: cf-mitigated: challenge"
+          "ms": 54963
         },
         "lloyds-of-london": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1099,
+          "ms": 685,
           "error": "Blocked at https://lloyds.wd3.myworkdayjobs.com/wday/cxs/lloyds/Lloyds-of-London/jobs: cf-mitigated: challenge"
         },
-        "thebostonteaparty": {
+        "astrazeneca": {
           "status": "closed",
-          "total": 18,
+          "total": 785,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1035
+          "ms": 118060
         },
         "jpmorgan-chase": {
           "status": "closed",
-          "total": 481,
+          "total": 480,
           "candidates": 0,
           "relevant": 0,
-          "ms": 4181
+          "ms": 4692
+        },
+        "thebostonteaparty": {
+          "status": "closed",
+          "total": 15,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 644
         },
         "intel": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 196,
+          "ms": 89,
           "error": "Blocked at https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs: cf-mitigated: challenge"
         },
         "swegongroup-swegon-i": {
@@ -1039,58 +1096,44 @@
           "total": 9,
           "candidates": 0,
           "relevant": 0,
-          "ms": 982
-        },
-        "astrazeneca": {
-          "status": "closed",
-          "total": 794,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 120383
-        },
-        "lloyds-banking-group": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1122,
-          "error": "Blocked at https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs: cf-mitigated: challenge"
-        },
-        "national-grid": {
-          "status": "open",
-          "total": 302,
-          "candidates": 120,
-          "relevant": 1,
-          "ms": 62968
-        },
-        "fco": {
-          "status": "closed",
-          "total": 80,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 12432
-        },
-        "capita": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1087,
-          "error": "Blocked at https://capita.wd3.myworkdayjobs.com/wday/cxs/capita/CapitaGlobal/jobs: cf-mitigated: challenge"
-        },
-        "british-airways": {
-          "status": "closed",
-          "total": 47,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 999
+          "ms": 756
         },
         "eoce": {
           "status": "closed",
           "total": 207,
           "candidates": 5,
           "relevant": 0,
-          "ms": 10770
+          "ms": 10746
+        },
+        "national-grid": {
+          "status": "open",
+          "total": 304,
+          "candidates": 120,
+          "relevant": 1,
+          "ms": 61020
+        },
+        "lloyds-banking-group": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 681,
+          "error": "Blocked at https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs: cf-mitigated: challenge"
+        },
+        "ccc": {
+          "status": "closed",
+          "total": 63,
+          "candidates": 1,
+          "relevant": 0,
+          "ms": 11869
+        },
+        "capita": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 706,
+          "error": "Blocked at https://capita.wd3.myworkdayjobs.com/wday/cxs/capita/CapitaGlobal/jobs: cf-mitigated: challenge"
         },
         "cgi": {
           "status": "manual",
@@ -1099,104 +1142,82 @@
           "relevant": 0,
           "ms": 1
         },
+        "morgan-stanley": {
+          "status": "closed",
+          "total": 46,
+          "candidates": 5,
+          "relevant": 0,
+          "ms": 50932
+        },
         "gchq": {
           "status": "closed",
           "total": 2,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1177
-        },
-        "kier": {
-          "status": "closed",
-          "total": 390,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1496
+          "ms": 1253
         },
         "ey": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1410
+          "ms": 1177
         },
-        "ccc": {
+        "fco": {
           "status": "closed",
-          "total": 63,
-          "candidates": 1,
-          "relevant": 0,
-          "ms": 11661
-        },
-        "morgan-stanley": {
-          "status": "closed",
-          "total": 46,
-          "candidates": 5,
-          "relevant": 0,
-          "ms": 51612
-        },
-        "bae-systems": {
-          "status": "closed",
-          "total": 234,
+          "total": 79,
           "candidates": 0,
           "relevant": 0,
-          "ms": 6986
-        },
-        "barclays": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1198,
-          "error": "Blocked at https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs: cf-mitigated: challenge"
-        },
-        "national-highways": {
-          "status": "closed",
-          "total": 3,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 2012
+          "ms": 11901
         },
         "co-op": {
           "status": "closed",
           "total": 152,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2793
+          "ms": 2714
+        },
+        "national-highways": {
+          "status": "closed",
+          "total": 3,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1367
+        },
+        "environmentalchemistrytestinglimited": {
+          "status": "closed",
+          "total": 3,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 670
         },
         "network-rail": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1378
-        },
-        "mace": {
-          "status": "closed",
-          "total": 244,
-          "candidates": 1,
-          "relevant": 0,
-          "ms": 6443
+          "ms": 1271
         },
         "ual": {
           "status": "closed",
           "total": 0,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1525
+          "ms": 2139
         },
-        "policerecruitment": {
+        "bae-systems": {
           "status": "closed",
-          "total": 0,
+          "total": 233,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1410
+          "ms": 7508
         },
         "thomsonreuters": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1679,
+          "ms": 99,
           "error": "Blocked at https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/external_career_site/jobs: cf-mitigated: challenge"
         },
         "dnapayments": {
@@ -1204,147 +1225,138 @@
           "total": 6,
           "candidates": 0,
           "relevant": 0,
-          "ms": 924
+          "ms": 598
+        },
+        "wd3": {
+          "status": "closed",
+          "total": 827,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 75418
         },
         "henryscheinone": {
           "status": "closed",
           "total": 0,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1158
+          "ms": 790
         },
-        "environmentalchemistrytestinglimited": {
-          "status": "closed",
-          "total": 3,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1024
-        },
-        "northeastern": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 116,
-          "error": "Blocked at https://northeastern.wd1.myworkdayjobs.com/wday/cxs/northeastern/careers/jobs: cf-mitigated: challenge"
-        },
-        "dvla": {
+        "rps": {
           "status": "manual",
           "total": null,
           "candidates": 0,
           "relevant": 0,
           "ms": 0
         },
-        "natwest": {
+        "northeastern": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1117,
-          "error": "Blocked at https://rbs.wd3.myworkdayjobs.com/wday/cxs/rbs/RBS/jobs: cf-mitigated: challenge"
+          "ms": 172,
+          "error": "Blocked at https://northeastern.wd1.myworkdayjobs.com/wday/cxs/northeastern/careers/jobs: cf-mitigated: challenge"
         },
-        "ageas": {
+        "policerecruitment": {
           "status": "closed",
-          "total": 7,
+          "total": 0,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1326
+          "ms": 2867
         },
-        "cisco": {
+        "salesforce": {
           "status": "closed",
-          "total": 60,
-          "candidates": 4,
+          "total": 1152,
+          "candidates": 2,
           "relevant": 0,
-          "ms": 7539
+          "ms": 59362
+        },
+        "ministry-of-defence": {
+          "status": "open",
+          "total": null,
+          "candidates": 2,
+          "relevant": 2,
+          "ms": 822
         },
         "environment-agency": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 635
+          "ms": 457
+        },
+        "bank-of-england": {
+          "status": "closed",
+          "total": 38,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1795
         },
         "newcastle-building-society": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1063,
+          "ms": 703,
           "error": "Blocked at https://newcastle.wd3.myworkdayjobs.com/wday/cxs/newcastle/NBSCareers/jobs: cf-mitigated: challenge"
-        },
-        "power-networks": {
-          "status": "closed",
-          "total": 13,
-          "candidates": 1,
-          "relevant": 0,
-          "ms": 2442
-        },
-        "aspire-defence-services": {
-          "status": "closed",
-          "total": 24,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1082
         },
         "puzzel": {
           "status": "closed",
           "total": 16,
           "candidates": 0,
           "relevant": 0,
-          "ms": 929
+          "ms": 699
         },
-        "howdenjoinerylimited": {
-          "status": "blocked",
+        "whitbread": {
+          "status": "manual",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1105,
-          "error": "Blocked at https://howdenjoinerylimited.wd103.myworkdayjobs.com/wday/cxs/howdenjoinerylimited/HowdensCareers/jobs: cf-mitigated: challenge"
+          "ms": 1
         },
         "saputo": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1619,
+          "ms": 162,
           "error": "Blocked at https://saputo.wd5.myworkdayjobs.com/wday/cxs/saputo/Saputo_External_Careers/jobs: cf-mitigated: challenge"
         },
-        "jet2": {
+        "aspire-defence-services": {
+          "status": "closed",
+          "total": 24,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 691
+        },
+        "leonardo": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 693,
+          "error": "Blocked at https://leonardocompany.wd3.myworkdayjobs.com/wday/cxs/leonardocompany/LeonardoCareerSite/jobs: cf-mitigated: challenge"
+        },
+        "barclays": {
+          "status": "blocked",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 695,
+          "error": "Blocked at https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs: cf-mitigated: challenge"
+        },
+        "cisco": {
           "status": "closed",
           "total": 60,
-          "candidates": 0,
+          "candidates": 4,
           "relevant": 0,
-          "ms": 3596
-        },
-        "northumbrian-water": {
-          "status": "closed",
-          "total": 21,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1498
-        },
-        "london-stock-exchange": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1086,
-          "error": "Blocked at https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs: cf-mitigated: challenge"
-        },
-        "rolls-royce": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1095,
-          "error": "Blocked at https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/Apprentice/jobs: cf-mitigated: challenge"
+          "ms": 7232
         },
         "anglian-water": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1120,
+          "ms": 675,
           "error": "Blocked at https://awg.wd3.myworkdayjobs.com/wday/cxs/awg/AW/jobs: cf-mitigated: challenge"
         },
         "ashbyhq": {
@@ -1352,42 +1364,36 @@
           "total": 14,
           "candidates": 0,
           "relevant": 0,
-          "ms": 68
+          "ms": 51
         },
-        "volkswagen": {
-          "status": "closed",
-          "total": 1,
+        "natwest": {
+          "status": "blocked",
+          "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1534
+          "ms": 681,
+          "error": "Blocked at https://rbs.wd3.myworkdayjobs.com/wday/cxs/rbs/RBS/jobs: cf-mitigated: challenge"
+        },
+        "jet2": {
+          "status": "closed",
+          "total": 60,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 3446
         },
         "yorkshire-water": {
           "status": "closed",
           "total": 32,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1479
-        },
-        "wd3": {
-          "status": "closed",
-          "total": 827,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 74812
-        },
-        "marsh-mclennan": {
-          "status": "open",
-          "total": 156,
-          "candidates": 2,
-          "relevant": 1,
-          "ms": 4017
+          "ms": 1281
         },
         "centrica-british-gas": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2624,
+          "ms": 664,
           "error": "Blocked at https://centrica.wd3.myworkdayjobs.com/wday/cxs/centrica/Centrica/jobs: cf-mitigated: challenge"
         },
         "balfour-beatty": {
@@ -1395,64 +1401,64 @@
           "total": 100,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1469
+          "ms": 1388
         },
         "grosvenor": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1117,
+          "ms": 725,
           "error": "Blocked at https://grosvenor.wd3.myworkdayjobs.com/wday/cxs/grosvenor/External_careers_site_Grosvenor/jobs: cf-mitigated: challenge"
+        },
+        "marsh-mclennan": {
+          "status": "open",
+          "total": 156,
+          "candidates": 2,
+          "relevant": 1,
+          "ms": 3664
+        },
+        "dhl": {
+          "status": "closed",
+          "total": 162,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 2955
         },
         "edf": {
           "status": "closed",
           "total": 47,
           "candidates": 0,
           "relevant": 0,
-          "ms": 970
-        },
-        "dhl": {
-          "status": "closed",
-          "total": 159,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 2990
-        },
-        "transport-for-london": {
-          "status": "closed",
-          "total": 39,
-          "candidates": 2,
-          "relevant": 0,
-          "ms": 4254
+          "ms": 1083
         },
         "nexus": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1133
+          "ms": 1071
         },
         "tfgm": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1843
+          "ms": 1361
         },
-        "jaguar-land-rover": {
+        "transport-for-london": {
           "status": "closed",
-          "total": 36,
-          "candidates": 0,
+          "total": 37,
+          "candidates": 2,
           "relevant": 0,
-          "ms": 1874
+          "ms": 4275
         },
         "bp": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 2589,
+          "ms": 704,
           "error": "Blocked at https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpCareers/jobs: cf-mitigated: challenge"
         },
         "pointer": {
@@ -1460,121 +1466,121 @@
           "total": 21,
           "candidates": 1,
           "relevant": 0,
-          "ms": 1126
+          "ms": 696
+        },
+        "jaguar-land-rover": {
+          "status": "closed",
+          "total": 37,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 1823
         },
         "severn-trent": {
           "status": "closed",
-          "total": 119,
+          "total": 120,
           "candidates": 1,
           "relevant": 0,
-          "ms": 2420
-        },
-        "royal-mail": {
-          "status": "closed",
-          "total": 877,
-          "candidates": 2,
-          "relevant": 0,
-          "ms": 15946
-        },
-        "british-united-provident-association": {
-          "status": "blocked",
-          "total": null,
-          "candidates": 0,
-          "relevant": 0,
-          "ms": 1112,
-          "error": "Blocked at https://bupa.wd3.myworkdayjobs.com/wday/cxs/bupa/EXT_CAREER/jobs: cf-mitigated: challenge"
+          "ms": 2139
         },
         "manchester-airports": {
           "status": "closed",
           "total": 43,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1584
+          "ms": 1298
         },
-        "salesforce": {
-          "status": "closed",
-          "total": 1158,
-          "candidates": 2,
-          "relevant": 0,
-          "ms": 89026
-        },
-        "nhs-england": {
-          "status": "manual",
+        "british-united-provident-association": {
+          "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1
+          "ms": 684,
+          "error": "Blocked at https://bupa.wd3.myworkdayjobs.com/wday/cxs/bupa/EXT_CAREER/jobs: cf-mitigated: challenge"
         },
         "deutsche-bank": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1237,
+          "ms": 694,
           "error": "Blocked at https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs: cf-mitigated: challenge"
         },
-        "thames-water": {
-          "status": "closed",
+        "nhs-england": {
+          "status": "manual",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 792
+          "ms": 0
         },
         "cummins": {
           "status": "open",
           "total": 52,
           "candidates": 2,
           "relevant": 1,
-          "ms": 1873
+          "ms": 1923
+        },
+        "thames-water": {
+          "status": "closed",
+          "total": null,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 568
         },
         "flagshipgroup": {
           "status": "closed",
           "total": 19,
           "candidates": 0,
           "relevant": 0,
-          "ms": 966
+          "ms": 694
         },
         "illinois": {
           "status": "closed",
-          "total": 345,
+          "total": 358,
           "candidates": 0,
           "relevant": 0,
-          "ms": 937
+          "ms": 1024
         },
         "graviteetopcoltd": {
           "status": "closed",
           "total": 26,
           "candidates": 2,
           "relevant": 0,
-          "ms": 1184
+          "ms": 750
         },
         "orderyoyo": {
           "status": "closed",
           "total": 100,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1211
+          "ms": 877
         },
-        "sse": {
+        "royal-mail": {
           "status": "closed",
-          "total": 87,
-          "candidates": 0,
+          "total": 885,
+          "candidates": 2,
           "relevant": 0,
-          "ms": 1698
+          "ms": 16067
         },
         "kyndryl": {
           "status": "closed",
           "total": 0,
           "candidates": 0,
           "relevant": 0,
-          "ms": 4076
+          "ms": 5103
+        },
+        "sse": {
+          "status": "closed",
+          "total": 89,
+          "candidates": 0,
+          "relevant": 0,
+          "ms": 926
         },
         "m-and-g": {
           "status": "blocked",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 1110,
+          "ms": 670,
           "error": "Blocked at https://mgpru.wd3.myworkdayjobs.com/wday/cxs/mgpru/mandgprudential/jobs: cf-mitigated: challenge"
         },
         "mars": {
@@ -1582,49 +1588,49 @@
           "total": 54,
           "candidates": 9,
           "relevant": 0,
-          "ms": 14700
+          "ms": 15784
         },
         "bnsf": {
           "status": "closed",
-          "total": 134,
+          "total": 132,
           "candidates": 12,
           "relevant": 0,
-          "ms": 18852
+          "ms": 19106
         },
         "schneider-electric": {
           "status": "closed",
           "total": null,
           "candidates": 0,
           "relevant": 0,
-          "ms": 73006,
+          "ms": 73003,
           "error": "The operation was aborted due to timeout"
         },
         "totalenergies": {
           "status": "closed",
           "total": 800,
-          "candidates": 1,
+          "candidates": 0,
           "relevant": 0,
-          "ms": 129264
+          "ms": 130329
         },
         "siemens-energy": {
           "status": "open",
-          "total": 712,
-          "candidates": 113,
+          "total": 745,
+          "candidates": 114,
           "relevant": 11,
-          "ms": 248750
+          "ms": 257449
         }
       }
     },
     "total": {
-      "raw": 867,
-      "relevant": 282,
-      "listings": 217,
+      "raw": 874,
+      "relevant": 281,
+      "listings": 215,
       "inserted": 1,
-      "updated": 216,
-      "deactivated": 1,
+      "updated": 214,
+      "deactivated": 3,
       "matchedExisting": 54,
-      "multiSource": 36,
-      "requests": 1107
+      "multiSource": 37,
+      "requests": 1083
     }
   }
 }
